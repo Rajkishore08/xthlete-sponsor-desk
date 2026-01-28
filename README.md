@@ -1,8 +1,10 @@
-# Welcome to your Lovable project
+# Xthlete Sponsor Desk
+
+A platform for sports sponsorship and community connection.
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+**URL**: https://xthlete.in
 
 ## How can I edit this code?
 
