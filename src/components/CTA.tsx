@@ -44,7 +44,9 @@ const CTA = () => {
 
           <div className="flex flex-wrap justify-center gap-4 mb-12">
             <a
-              href="mailto:partnerships@xthlete.in"
+              href="https://xthlete.in/contact"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-gradient-primary text-primary-foreground font-semibold px-8 py-4 rounded-full text-lg shadow-glow hover:shadow-lg transition-all duration-300 hover:scale-105"
             >
               Get in Touch
@@ -84,11 +86,24 @@ const CTA = () => {
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.3 }}
-          className="mt-20 text-center"
+          className="mt-20 pt-8 border-t border-border/20"
         >
-          <p className="text-muted-foreground text-sm">
-            Xthlete — connecting brands with India's next generation of athletes.
-          </p>
+          <div className="flex flex-col md:flex-row justify-between items-center gap-4">
+            <p className="text-muted-foreground text-sm">
+              &copy; {new Date().getFullYear()} Xthlete. All rights reserved.
+            </p>
+            <p className="text-muted-foreground text-sm text-center md:text-right">
+              Developed by Raj Kishore -{" "}
+              <a 
+                href="https://tsinnovations.in" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-primary hover:text-primary/80 transition-colors"
+              >
+                Techno Spirits Innovations
+              </a>
+            </p>
+          </div>
         </motion.div>
       </div>
     </section>
